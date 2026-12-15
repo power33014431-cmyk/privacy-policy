@@ -1,0 +1,29 @@
+# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서)
+
+구글 플레이 스토어에 등록할 세 앱의 개인정보처리방침 공개 페이지입니다.
+
+- https://power33014431-cmyk.github.io/privacy-policy/ — 목록
+- https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (com.ssokjaego.app)
+- https://power33014431-cmyk.github.io/privacy-policy/ttak-pay.html — 딱급여 (com.ttakpay.app)
+- https://power33014431-cmyk.github.io/privacy-policy/clean-viewer.html — 깔끔문서 (com.cleanviewer.app)
+
+## 고칠 때
+
+GitHub Pages가 **`gh-pages` 브랜치**를 배포하도록 설정되어 있습니다(API 권한 때문에 `main`을 소스로 지정하지 못해, `gh-pages` 브랜치를 올리며 자동 활성화됨).
+
+그래서 방침을 고칠 때는 같은 내용을 **`main`과 `gh-pages` 두 브랜치에 모두** 올려 주세요. `gh-pages`에 올린 것만 실제로 인터넷에 반영됩니다.
+
+    git checkout main && git add -A && git commit -m "..." && git push origin main
+    git checkout gh-pages && git merge main && git push origin gh-pages
+
+`index.html`이 첫 페이지이고, 나머지 세 html 파일이 각 앱의 방침입니다. `.nojekyll`은 Jekyll 처리를 끄는 파일이라 지우지 마세요.
+
+## 방침 원본
+
+각 앱 저장소의 스토어 자산 폴더에 있는 `privacy-policy.html`이 원본입니다.
+
+- 쏙재고: 시행일 2026-12-14 (팀 매장 공유 Supabase 동기화 · 인앱결제 · 오류 건의함 Web3Forms 반영)
+- 딱급여: 시행일 2026-12-13
+- 깔끔문서: 시행일 2026-12-13
+
+문의: nambu3301@naver.com
