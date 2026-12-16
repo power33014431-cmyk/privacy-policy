@@ -1,11 +1,12 @@
-# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서)
+# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록)
 
-구글 플레이 스토어에 등록할 세 앱의 개인정보처리방침 공개 페이지입니다.
+구글 플레이 스토어에 등록할 네 앱의 개인정보처리방침 공개 페이지입니다.
 
 - https://power33014431-cmyk.github.io/privacy-policy/ — 목록
 - https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (com.ssokjaego.app)
 - https://power33014431-cmyk.github.io/privacy-policy/ttak-pay.html — 딱급여 (com.ttakpay.app)
 - https://power33014431-cmyk.github.io/privacy-policy/clean-viewer.html — 깔끔문서 (com.cleanviewer.app)
+- https://power33014431-cmyk.github.io/privacy-policy/nyang-block.html — 냥냥 블록 - 고양이 퍼즐 (com.nyangblock.app)
 
 ## 고칠 때
 
@@ -16,7 +17,7 @@ GitHub Pages가 **`gh-pages` 브랜치**를 배포하도록 설정되어 있습�
     git checkout main && git add -A && git commit -m "..." && git push origin main
     git checkout gh-pages && git merge main && git push origin gh-pages
 
-`index.html`이 첫 페이지이고, 나머지 세 html 파일이 각 앱의 방침입니다. `.nojekyll`은 Jekyll 처리를 끄는 파일이라 지우지 마세요.
+`index.html`이 첫 페이지이고, 나머지 네 html 파일이 각 앱의 방침입니다. `.nojekyll`은 Jekyll 처리를 끄는 파일이라 지우지 마세요.
 
 ## 방침 원본
 
@@ -25,5 +26,6 @@ GitHub Pages가 **`gh-pages` 브랜치**를 배포하도록 설정되어 있습�
 - 쏙재고: 시행일 2026-12-14 (팀 매장 공유 Supabase 동기화 · 인앱결제 · 오류 건의함 Web3Forms 반영)
 - 딱급여: 시행일 2026-12-13
 - 깔끔문서: 시행일 2026-12-13
+- 냥냥 블록: 시행일 2026-12-16 (AdMob 광고 · 인앱결제 3종 · 주간 리그 Supabase 순위표 반영)
 
 문의: nambu3301@naver.com
