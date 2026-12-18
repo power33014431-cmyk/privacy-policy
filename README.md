@@ -1,12 +1,13 @@
-# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록)
+# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록 · 딱기한)
 
-구글 플레이 스토어에 등록할 네 앱의 개인정보처리방침 공개 페이지입니다.
+구글 플레이 스토어에 등록할 다섯 앱의 개인정보처리방침 공개 페이지입니다.
 
 - https://power33014431-cmyk.github.io/privacy-policy/ — 목록
 - https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (kr.hjhapps.ssokjaego)
 - https://power33014431-cmyk.github.io/privacy-policy/ttak-pay.html — 딱급여 (kr.hjhapps.ttakpay)
 - https://power33014431-cmyk.github.io/privacy-policy/clean-viewer.html — 깔끔문서 (kr.hjhapps.cleanviewer)
 - https://power33014431-cmyk.github.io/privacy-policy/nyang-block.html — 냥냥 블록 - 고양이 퍼즐 (com.nyangblock.app)
+- https://power33014431-cmyk.github.io/privacy-policy/dakgihan.html — 딱기한 · 소비기한 관리 (kr.hjhapps.dakgihan)
 
 ## 고칠 때
 
@@ -27,5 +28,6 @@ GitHub Pages가 **`gh-pages` 브랜치**를 배포하도록 설정되어 있습�
 - 딱급여: 시행일 2026-12-13
 - 깔끔문서: 시행일 2026-12-13
 - 냥냥 블록: 시행일 2026-12-16 (AdMob 광고 · 인앱결제 3종 · 주간 리그 Supabase 순위표 반영)
+- 딱기한: 시행일 2026-12-18 (AdMob 광고 · 로컬 알림 · 카메라 바코드/날짜 OCR · 오류 건의함 Web3Forms 반영)
 
 문의: nambu3301@naver.com
