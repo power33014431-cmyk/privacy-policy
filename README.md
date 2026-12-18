@@ -3,9 +3,9 @@
 구글 플레이 스토어에 등록할 네 앱의 개인정보처리방침 공개 페이지입니다.
 
 - https://power33014431-cmyk.github.io/privacy-policy/ — 목록
-- https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (com.ssokjaego.app)
-- https://power33014431-cmyk.github.io/privacy-policy/ttak-pay.html — 딱급여 (com.ttakpay.app)
-- https://power33014431-cmyk.github.io/privacy-policy/clean-viewer.html — 깔끔문서 (com.cleanviewer.app)
+- https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (kr.hjhapps.ssokjaego)
+- https://power33014431-cmyk.github.io/privacy-policy/ttak-pay.html — 딱급여 (kr.hjhapps.ttakpay)
+- https://power33014431-cmyk.github.io/privacy-policy/clean-viewer.html — 깔끔문서 (kr.hjhapps.cleanviewer)
 - https://power33014431-cmyk.github.io/privacy-policy/nyang-block.html — 냥냥 블록 - 고양이 퍼즐 (com.nyangblock.app)
 
 ## 고칠 때
