@@ -1,6 +1,6 @@
-# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록 · 딱기한 · 딱소음)
+# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록 · 딱기한 · 딱소음 · 시그널 제로)
 
-구글 플레이 스토어에 등록할 여섯 앱의 개인정보처리방침 공개 페이지입니다.
+구글 플레이 스토어에 등록할 일곱 앱의 개인정보처리방침 공개 페이지입니다.
 
 - https://power33014431-cmyk.github.io/privacy-policy/ — 목록
 - https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (kr.hjhapps.ssokjaego)
@@ -9,6 +9,7 @@
 - https://power33014431-cmyk.github.io/privacy-policy/nyang-block.html — 냥냥 블록 - 고양이 퍼즐 (com.nyangblock.app)
 - https://power33014431-cmyk.github.io/privacy-policy/dakgihan.html — 딱기한 · 소비기한 관리 (kr.hjhapps.dakgihan)
 - https://power33014431-cmyk.github.io/privacy-policy/ddaksoem.html — 딱소음 · 층간소음 증거 기록기 (kr.hjhapps.ddaksoem)
+- https://power33014431-cmyk.github.io/privacy-policy/signal-zero.html — 시그널 제로 · 시즌 1 (kr.hjhapps.signalzero)
 
 ## 고칠 때
 
