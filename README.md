@@ -1,6 +1,6 @@
-# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록 · 딱기한 · 딱소음 · 시그널 제로 · 딱한잔)
+# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록 · 딱기한 · 딱소음 · 시그널 제로 · 딱한잔 · 딱붙어)
 
-구글 플레이 스토어에 등록할 여덟 앱의 개인정보처리방침 공개 페이지입니다.
+구글 플레이 스토어에 등록할 아홉 앱의 개인정보처리방침 공개 페이지입니다.
 
 - https://power33014431-cmyk.github.io/privacy-policy/ — 목록
 - https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (kr.hjhapps.ssokjaego)
@@ -11,6 +11,7 @@
 - https://power33014431-cmyk.github.io/privacy-policy/ddaksoem.html — 딱소음 · 층간소음 증거 기록기 (kr.hjhapps.ddaksoem)
 - https://power33014431-cmyk.github.io/privacy-policy/signal-zero.html — 시그널 제로 · 시즌 1 (kr.hjhapps.signalzero)
 - https://power33014431-cmyk.github.io/privacy-policy/ddakhanjan.html — 딱한잔 · 술게임 · 파티 게임 (kr.hjhapps.ddakhanjan)
+- https://power33014431-cmyk.github.io/privacy-policy/ttakduel.html — 딱붙어 · 2인용 게임 · 친구 대전 (kr.hjhapps.ttakduel)
 
 ## 고칠 때
 
@@ -34,5 +35,6 @@ GitHub Pages가 **`gh-pages` 브랜치**를 배포하도록 설정되어 있습�
 - 딱기한: 시행일 2026-12-18 (AdMob 광고 · 로컬 알림 · 카메라 바코드/날짜 OCR · 오류 건의함 Web3Forms 반영)
 - 딱소음: 시행일 2026-12-27 (마이크 권한 · 100% 로컬 저장 · 통신비밀보호법 비공인 참고용 · 화면이 켜져 있는 동안만 측정(야간 감시 포그라운드 서비스·알림 제거) · AdMob · 평생 프로 · 오류 건의함 Web3Forms 반영)
 - 딱한잔: 시행일 2026-12-28 (AdMob 광고 · 100% 로컬 저장 · 인앱결제 없음 · 술자리 19+ 모드 · 계정/서버 없음)
+- 딱붙어: 시행일 2026-12-29 (AdMob 광고 — 13종 미니게임 플레이·결과 화면엔 광고 없음 · 100% 로컬 저장 · 인앱결제 없음 · 계정/서버 없음)
 
 문의: nambu3301@naver.com
