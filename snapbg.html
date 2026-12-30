@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>딱누끼 개인정보처리방침</title>
+<style>
+  :root{--ink:#0F172A;--ink2:#475569;--line:rgba(15,23,42,.10);--blue:#2E5BFF;--blue2:#5B86FF;--bg:#F5F6F8;--card:#FFFFFF;--warn:#B45309}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(900px 600px at 50% -12%,#DCE8FF 0%,rgba(245,246,248,0) 62%),var(--bg);color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;line-height:1.75;-webkit-text-size-adjust:100%}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 18px 72px}
+  h1{font-size:24px;letter-spacing:-.03em;margin:0 0 6px}
+  .sub{color:var(--ink2);font-size:13px;margin:0 0 28px}
+  h2{font-size:16px;letter-spacing:-.02em;margin:30px 0 8px;padding-top:18px;border-top:1px solid var(--line);color:#0F172A}
+  p,li{font-size:14px;color:#334155}
+  ul{padding-left:20px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0;box-shadow:0 8px 24px -18px rgba(15,23,42,.25)}
+  .box b{color:var(--blue)}
+  .note{background:rgba(180,83,9,.07);border:1px solid rgba(180,83,9,.28);border-radius:14px;padding:16px 18px;margin:16px 0}
+  .note b{color:var(--warn)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;background:var(--card)}
+  th{background:#F1F4F9;font-weight:700}
+  .foot{margin-top:32px;font-size:12px;color:var(--ink2)}
+  a{color:var(--blue)}
+  .en{border-top:1px dashed var(--line);margin-top:40px;padding-top:8px}
+  .en h2:first-of-type{margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>딱누끼 개인정보처리방침</h1>
+  <p class="sub">시행일: 2026년 12월 30일 · 앱 이름: 딱누끼 (SnapBG) · 패키지: kr.hjhapps.snapbg</p>
+
+  <div class="box">
+    <b>한 줄 요약</b>
+    <p style="margin:6px 0 0">딱누끼는 <b>회원가입도, 로그인도, 운영자 서버도 없습니다.</b>
+    사진(원본·편집 중인 사진·저장한 결과)은 <b>모두 사용자 기기 안에서만</b> 처리되고 저장됩니다. 사진을 개발자나 외부 서버로 전송하지 않습니다.
+    다만 ‘저장 &amp; 공유’ 화면 하단의 <b>광고(Google AdMob 배너 1개)</b>를 위해 구글이 광고 식별자 등을 처리합니다.
+    2026년 12월 출시 버전에는 인앱 구매가 없습니다.</p>
+  </div>
+
+  <h2>1. 수집하지 않는 정보 (사진)</h2>
+  <ul>
+    <li><b>사진 파일</b>: 선택하거나 촬영한 사진은 기기 안에서만 열려 누끼(피사체 분리)·배경 교체·저장에 쓰입니다. 서버로 업로드하지 않습니다.</li>
+    <li><b>AI 누끼(Google ML Kit Subject Segmentation)</b>: 기기 안에서 실행되는 온디바이스 모델입니다. Google Play 서비스가 모델 파일(작은 용량)을 한 번 내려받으며, 사진 내용은 모델로 전송되지 않습니다.</li>
+    <li><b>작업 정보</b>: 편집 중인 사진·마스크·배경 설정은 앱을 닫아도 이어서 할 수 있도록 <b>기기 안(앱 내부 저장소)</b>에만 임시 저장됩니다. ‘다른 사진 바로 하기’ 또는 초안 삭제로 언제든 지울 수 있습니다.</li>
+    <li><b>설정</b>: 언어(KR/EN) 선택만 기기 안에 저장됩니다.</li>
+  </ul>
+
+  <h2>2. 사진의 저장 위치와 공유</h2>
+  <ul>
+    <li>‘저장하기’를 누르면 기기의 <b>Pictures/SnapBG</b> 폴더에 저장됩니다. ZIP 파일은 <b>Download/SnapBG</b> 또는 공유 시트로 전달됩니다.</li>
+    <li>‘공유하기’를 누른 경우에만 안드로이드 공유 시트가 열리고, <b>사용자가 고른 앱</b>으로 파일이 전달됩니다. 개발자는 그 내용을 알 수 없습니다.</li>
+  </ul>
+
+  <h2>3. 앱 권한</h2>
+  <table>
+    <tr><th>권한</th><th>쓰임</th></tr>
+    <tr><td>INTERNET</td><td>광고(Google AdMob) 불러오기 — 사진 전송에는 쓰지 않음</td></tr>
+    <tr><td>com.google.android.gms.permission.AD_ID</td><td>광고 제공·빈도 제한 (Google Mobile Ads SDK)</td></tr>
+    <tr><td>WRITE_EXTERNAL_STORAGE (Android 9 이하만)</td><td>구형 기기에서 Pictures/SnapBG 에 저장할 때만</td></tr>
+  </table>
+  <p>카메라 권한은 요청하지 않습니다(촬영은 안드로이드 기본 카메라 앱으로 넘김). 사진 선택은 Photo Picker/문서 선택기, 저장은 Android 10 이상 MediaStore 를 써서 저장소·갤러리 권한을 요청하지 않습니다.</p>
+
+  <h2>4. 광고 (Google AdMob)</h2>
+  <ul>
+    <li>광고는 <b>‘저장 &amp; 공유’ 화면 하단의 배너 1개</b>만 표시됩니다.</li>
+    <li>Google 및 광고 파트너는 광고 제공을 위해 기기 정보·광고 ID(AAID) 등을 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/ads">Google 광고 기술</a>을 확인해 주세요.</li>
+    <li>EEA·영국·스위스 사용자에게는 Google UMP 동의 메시지가 게시된 경우 동의 절차가 표시됩니다.</li>
+    <li>광고 ID 재설정·삭제는 폰 설정 → Google → 광고에서 할 수 있습니다.</li>
+  </ul>
+
+  <h2>5. 제3자 제공 · 보관 · 파기</h2>
+  <ul>
+    <li>개발자는 사용자의 사진이나 개인정보를 수집·보관·판매하지 않습니다.</li>
+    <li>기기에 저장된 파일은 사용자가 파일 앱·앱 안의 삭제 기능으로 언제든 지울 수 있습니다. 앱을 삭제하면 앱 내부의 임시 저장(초안)·설정도 함께 지워집니다.</li>
+  </ul>
+
+  <h2>6. 아동의 개인정보</h2>
+  <p>딱누끼는 13세 이상을 대상으로 하며, 어린이의 개인정보를 알면서 수집하지 않습니다.</p>
+
+  <h2>7. 증명사진 규격 안내</h2>
+  <div class="note">
+    <b>안내용 도구입니다.</b> 증명사진 규격(반명함·이력서, 여권, 운전면허, 미국 비자, 4×6 인화 시트)은 일반적인 크기·배치를 돕기 위한 기능입니다.
+    실제 접수·발급 기관의 최신 규정과 요구 사항을 반드시 확인해 주세요. 딱누끼는 정부·공공기관·발급 기관과 제휴하거나 보증하지 않습니다.
+  </div>
+
+  <h2>8. 방침 변경 · 문의</h2>
+  <p>이 방침이 바뀌면 이 페이지에 시행일과 함께 공지합니다. 문의: <a href="mailto:nambu3301@naver.com">nambu3301@naver.com</a></p>
+
+  <div class="en">
+    <h1 style="font-size:20px">SnapBG Privacy Policy</h1>
+    <p class="sub">Effective: December 30, 2026 · App: SnapBG (딱누끼) · Package: kr.hjhapps.snapbg</p>
+
+    <div class="box">
+      <b>Short version</b>
+      <p style="margin:6px 0 0">SnapBG has <b>no sign-up, no login and no developer server.</b>
+      Your photos (originals, the edit in progress, and saved results) are processed and stored <b>only on your device</b> and are never uploaded.
+      The only third-party processing comes from the <b>single Google AdMob banner</b> at the bottom of the Save &amp; share screen. The December 2026 release has no in-app purchases.</p>
+    </div>
+
+    <h2>1. Photos we do not collect</h2>
+    <ul>
+      <li><b>Photo files</b> are opened on-device for cutout, background swap and export. They are not sent to any server.</li>
+      <li><b>AI cutout (Google ML Kit Subject Segmentation)</b> runs on-device. Google Play services downloads the model file once; photo content is not sent to the model.</li>
+      <li><b>Work in progress</b> (the photo, mask and background settings) is auto-saved <b>inside the app on this device</b> so you can resume later, and can be cleared any time with “Start with another photo”.</li>
+      <li><b>Settings</b>: only the language choice (KR/EN) is stored on the device.</li>
+    </ul>
+
+    <h2>2. Where files go</h2>
+    <ul>
+      <li>Photos are saved to <b>Pictures/SnapBG</b>; ZIP files go to <b>Download/SnapBG</b> or the share sheet.</li>
+      <li>The Android share sheet opens only when you tap Share, and the file goes to <b>the app you choose</b>. The developer cannot see it.</li>
+    </ul>
+
+    <h2>3. Permissions</h2>
+    <ul>
+      <li><b>INTERNET</b> — loading ads (Google AdMob); not used to transmit photos.</li>
+      <li><b>AD_ID</b> — ad delivery and frequency capping (Google Mobile Ads SDK).</li>
+      <li><b>WRITE_EXTERNAL_STORAGE (Android 9 and below only)</b> — saving to Pictures/SnapBG on legacy devices.</li>
+      <li>No camera permission (capture is delegated to the system camera app). No storage or gallery permission on Android 10+ (Photo Picker / MediaStore).</li>
+    </ul>
+
+    <h2>4. Ads (Google AdMob)</h2>
+    <ul>
+      <li>One banner, at the bottom of the Save &amp; share screen only.</li>
+      <li>Google and its partners may process device information and the advertising ID to serve ads. See <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">How Google uses ads</a>.</li>
+      <li>Users in the EEA, UK and Switzerland see a consent flow when a Google UMP message is published.</li>
+      <li>You can reset or delete your advertising ID in Settings → Google → Ads.</li>
+    </ul>
+
+    <h2>5. Sharing, retention, deletion</h2>
+    <p>The developer does not collect, store or sell your photos or personal data. Files on your device can be deleted any time from your file manager or inside the app; uninstalling the app removes its internal draft and settings.</p>
+
+    <h2>6. Children</h2>
+    <p>SnapBG is intended for users aged 13 and over and does not knowingly collect personal information from children.</p>
+
+    <h2>7. ID photo specs</h2>
+    <div class="note">
+      <b>A size guide tool only.</b> ID photo specs (ID/resume, passport, driver's license, US visa, 4×6 print sheet) help with common sizes and layout.
+      Always check the latest rules of the office you apply to. SnapBG is not affiliated with, or endorsed by, any government or issuing agency.
+    </div>
+
+    <h2>8. Changes &amp; contact</h2>
+    <p>Changes to this policy will be posted on this page with a new effective date. Contact: <a href="mailto:nambu3301@naver.com">nambu3301@naver.com</a></p>
+  </div>
+
+  <p class="foot">딱누끼 (SnapBG) · kr.hjhapps.snapbg · 개인정보처리방침 v1.0 (2026-12-30)</p>
+</div>
+</body>
+</html>
