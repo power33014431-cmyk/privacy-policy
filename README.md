@@ -1,6 +1,6 @@
-# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록 · 딱기한 · 딱소음 · 시그널 제로 · 딱한잔 · 딱붙어 · 딱누끼)
+# 개인정보처리방침 (쏙재고 · 딱급여 · 깔끔문서 · 냥냥 블록 · 딱기한 · 딱소음 · 시그널 제로 · 딱한잔 · 딱붙어 · 딱누끼 · 딱쿠폰)
 
-구글 플레이 스토어에 등록할 열 앱의 개인정보처리방침 공개 페이지입니다.
+구글 플레이 스토어에 등록할 열한 앱의 개인정보처리방침 공개 페이지입니다.
 
 - https://power33014431-cmyk.github.io/privacy-policy/ — 목록
 - https://power33014431-cmyk.github.io/privacy-policy/ssok-jaego.html — 쏙재고 (kr.hjhapps.ssokjaego)
@@ -13,6 +13,7 @@
 - https://power33014431-cmyk.github.io/privacy-policy/ddakhanjan.html — 딱한잔 · 술게임 · 파티 게임 (kr.hjhapps.ddakhanjan)
 - https://power33014431-cmyk.github.io/privacy-policy/ttakduel.html — 딱붙어 · 2인용 게임 · 친구 대전 (kr.hjhapps.ttakduel)
 - https://power33014431-cmyk.github.io/privacy-policy/snapbg.html — 딱누끼 · AI 누끼 · 배경 제거 (kr.hjhapps.snapbg)
+- https://power33014431-cmyk.github.io/privacy-policy/ddakcoupon.html — 딱쿠폰 · 게임 쿠폰 · 게임톡 (kr.hjhapps.ddakcoupon)
 
 ## 고칠 때
 
@@ -23,7 +24,7 @@ GitHub Pages가 **`gh-pages` 브랜치**를 배포하도록 설정되어 있습�
     git checkout main && git add -A && git commit -m "..." && git push origin main
     git checkout gh-pages && git merge main && git push origin gh-pages
 
-`index.html`이 첫 페이지이고, 나머지 네 html 파일이 각 앱의 방침입니다. `.nojekyll`은 Jekyll 처리를 끄는 파일이라 지우지 마세요.
+`index.html`이 첫 페이지이고, 나머지 html 파일이 각 앱의 방침입니다. `.nojekyll`은 Jekyll 처리를 끄는 파일이라 지우지 마세요.
 
 ## 방침 원본
 
@@ -38,5 +39,6 @@ GitHub Pages가 **`gh-pages` 브랜치**를 배포하도록 설정되어 있습�
 - 딱한잔: 시행일 2026-12-28 (AdMob 광고 · 100% 로컬 저장 · 인앱결제 없음 · 술자리 19+ 모드 · 계정/서버 없음)
 - 딱붙어: 시행일 2026-12-29 (AdMob 광고 — 13종 미니게임 플레이·결과 화면엔 광고 없음 · 100% 로컬 저장 · 인앱결제 없음 · 계정/서버 없음)
 - 딱누끼: 시행일 2026-12-30 (AdMob 광고 — ‘저장 & 공유’ 화면 하단 배너 1개 · 사진은 기기 안에서만 처리 · 온디바이스 ML Kit · 인앱결제 없음 · 계정/서버 없음)
+- 딱쿠폰: 시행일 2027-01-02 (원본 `downloads/ddakcoupon-playstore-prep/privacy-tapcoupon.html` → `ddakcoupon.html` · AdMob 배너 1개 · Supabase 실시간 게임톡·쿠폰 제보 · 앱 권한 7개(광고 SDK 내부 선언 포함) · 닉네임 최대 12자 · 쿠폰 코드 영문·숫자·-·_·! 대소문자 유지 · 인앱결제 없음)
 
 문의: nambu3301@naver.com

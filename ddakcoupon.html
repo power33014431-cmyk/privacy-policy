@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>딱쿠폰 개인정보처리방침</title>
+<style>
+  :root{--ink:#0F172A;--ink2:#475569;--line:rgba(15,23,42,.10);--blue:#2E5BFF;--blue2:#5B86FF;--bg:#F5F6F8;--card:#FFFFFF;--warn:#B45309}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(900px 600px at 50% -12%,#DCE8FF 0%,rgba(245,246,248,0) 62%),var(--bg);color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;line-height:1.75;-webkit-text-size-adjust:100%}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 18px 72px}
+  h1{font-size:24px;letter-spacing:-.03em;margin:0 0 6px}
+  .sub{color:var(--ink2);font-size:13px;margin:0 0 28px}
+  h2{font-size:16px;letter-spacing:-.02em;margin:30px 0 8px;padding-top:18px;border-top:1px solid var(--line);color:#0F172A}
+  p,li{font-size:14px;color:#334155}
+  ul{padding-left:20px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0;box-shadow:0 8px 24px -18px rgba(15,23,42,.25)}
+  .box b{color:var(--blue)}
+  .note{background:rgba(180,83,9,.07);border:1px solid rgba(180,83,9,.28);border-radius:14px;padding:16px 18px;margin:16px 0}
+  .note b{color:var(--warn)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;background:var(--card)}
+  th{background:#F1F4F9;font-weight:700}
+  .foot{margin-top:32px;font-size:12px;color:var(--ink2)}
+  a{color:var(--blue)}
+  .en{border-top:1px dashed var(--line);margin-top:40px;padding-top:8px}
+  .en h2:first-of-type{margin-top:14px}
+  code{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:#EEF2FB;border-radius:5px;padding:1px 5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>딱쿠폰 개인정보처리방침</h1>
+  <p class="sub">시행일: 2027년 1월 2일 · 앱 이름: 딱쿠폰 (TapCoupon) · 패키지: kr.hjhapps.ddakcoupon</p>
+
+  <div class="box">
+    <b>한 줄 요약</b>
+    <p style="margin:6px 0 0">딱쿠폰은 <b>회원가입도, 로그인도, 실명 계정도 없습니다.</b>
+    쿠폰 목록은 공개 JSON 피드(GitHub Pages)를 읽어 옵니다.
+    즐겨찾기·언어 설정·차단 목록·답글·오프라인 사본은 <b>사용자 기기 안에만</b> 저장됩니다.
+    다만 <b>게임톡 글·좋아요·신고·쿠폰 제보</b>는 다른 사용자와 실시간으로 나누기 위해
+    <b>익명 닉네임과 함께 Supabase 데이터베이스에 저장·공개</b>됩니다(아래 4번).
+    홈 화면 하단의 <b>광고(Google AdMob 배너 1개)</b>를 위해 구글이 광고 식별자 등을 처리합니다.
+    2027년 1월 출시 버전에는 인앱 구매가 없습니다.</p>
+  </div>
+
+  <h2>1. 수집하지 않는 정보</h2>
+  <ul>
+    <li><b>계정 정보</b>: 이름·전화번호·이메일·생년월일을 묻지 않으며 계정을 만들지 않습니다.</li>
+    <li><b>기기 권한</b>: 위치·연락처·카메라·사진·마이크·알림 권한을 요청하지 않습니다. 아래 6번에 적은 권한만 선언하며 모두 설치 시 자동 허용되는 일반 권한이라 실행 중 권한을 묻는 팝업이 없습니다.</li>
+    <li><b>사용 기록</b>: 어떤 쿠폰을 복사했는지, 어떤 게임을 즐겨찾기했는지는 개발자에게 전송하지 않습니다.</li>
+    <li><b>실명·연락처</b>: 게임톡과 쿠폰 제보에는 앱이 자동으로 만든 익명 닉네임(예: 모험가#123)을 쓰거나, 사용자가 직접 정한 별명만 씁니다. 실명을 요구하지 않습니다.</li>
+  </ul>
+
+  <h2>2. 기기 안에만 저장되는 정보</h2>
+  <ul>
+    <li><b>설정</b>: 언어(한국어 / English), 정렬·필터 선택, 최근 선택한 게임, 최근 닉네임.</li>
+    <li><b>내 게임</b>: 즐겨찾기한 게임 목록.</li>
+    <li><b>게임톡 답글·차단</b>: 내가 단 답글, 차단한 닉네임 목록, 신고한 글 표시.</li>
+    <li><b>이 기기에서 누른 표시</b>: 좋아요·‘됨 / 안됨’을 이미 눌렀다는 기록(중복 투표 방지용), 공개 피드 쿠폰의 로컬 투표.</li>
+    <li><b>오프라인 사본</b>: 마지막으로 받은 공개 쿠폰 피드, 게임톡 글·쿠폰 제보의 사본(연결이 안 될 때 보여 주기 위한 캐시).</li>
+    <li>연결이 끊겼을 때 남긴 게임톡 글·쿠폰 제보(서버로 보내지 못한 로컬 저장분).</li>
+  </ul>
+  <p>위 정보는 <b>이 기기의 앱 저장소</b>에만 있습니다. 폰 설정의 앱 데이터 삭제 또는 앱 삭제로 지울 수 있습니다.</p>
+
+  <h2>3. 공개 쿠폰 피드 내려받기</h2>
+  <ul>
+    <li>앱을 열면 쿠폰 목록을 최신으로 받기 위해 아래 <b>읽기 전용 공개 파일</b>을 내려받습니다(GitHub Pages, 백업: GitHub raw).
+      <ul>
+        <li><code>https://power33014431-cmyk.github.io/tapcoupon/coupons.json</code></li>
+        <li><code>https://raw.githubusercontent.com/power33014431-cmyk/tapcoupon/main/public/coupons.json</code></li>
+      </ul>
+    </li>
+    <li>이 요청에는 개인정보·기기 식별자를 보내지 않으며, 받는 것은 게임 이름·쿠폰 코드·보상·출처 같은 공개 정보뿐입니다.</li>
+    <li>연결이 안 되면 마지막으로 받은 사본이나 앱에 들어 있는 사본을 보여 줍니다.</li>
+  </ul>
+
+  <h2>4. 게임톡 · 쿠폰 제보 (실시간 공개 — Supabase)</h2>
+  <p>게임톡과 쿠폰 제보는 다른 사용자와 실시간으로 나누기 위해 <b>Supabase</b>(클라우드 PostgreSQL 데이터베이스 서비스, 프로젝트 <code>mimirxedvpupgmfsxvwi</code>)에 저장되고 앱의 공개(publishable) 키로 접속합니다. 앱은 Supabase에 로그인하지 않으며, 개인 계정은 없습니다. 앱이 주고받는 내용은 아래와 같습니다.</p>
+  <table>
+    <tr><th>항목</th><th>저장되는 내용</th><th>볼 수 있는 사람</th></tr>
+    <tr>
+      <td><b>게임톡 글</b><br><code>tc_messages</code></td>
+      <td>게임 ID·게임 이름(톡 전용 게임), 닉네임(자동 익명 또는 직접 입력한 별명, 최대 12자), 글 종류(쿠폰제보·잡담·질문), 본문(최대 140자), 좋아요 수, 작성 시각</td>
+      <td>모든 사용자에게 실시간 공개</td>
+    </tr>
+    <tr>
+      <td><b>좋아요·됨/안됨 투표</b><br><code>tc_votes</code></td>
+      <td>대상 글 또는 제보의 ID, 표 종류(좋아요 / 됨 / 안됨), 시각. <b>누가 눌렀는지는 저장하지 않습니다.</b></td>
+      <td>개별 기록은 읽을 수 없게 막혀 있고, 합계 숫자만 공개됩니다</td>
+    </tr>
+    <tr>
+      <td><b>신고</b><br><code>tc_reports</code></td>
+      <td>대상 종류(글), 대상 글 ID, 신고 사유(최대 300자), 시각</td>
+      <td>운영자만 확인(앱·공개 API로는 읽을 수 없음)</td>
+    </tr>
+    <tr>
+      <td><b>쿠폰 제보</b><br><code>tc_submissions</code></td>
+      <td>게임 ID, 쿠폰 코드(영문·숫자와 -·_·!, 입력한 대소문자 그대로), 보상 설명(선택), 만료일(선택), 검토 상태(검증 대기/검증 완료/반려), 됨·안됨 표 수, 작성 시각</td>
+      <td>모든 사용자에게 즉시 공개(‘제보됨 · 검증 대기’, 됨 3표 이상이면 ‘유저 검증 완료’로 표시) · 제보자 닉네임은 이 항목에 저장되지 않음</td>
+    </tr>
+  </table>
+  <ul>
+    <li><b>제보 알림</b>: 쿠폰 제보 시 ‘게임톡에도 제보 알림 남기기’를 켜면(기본 켜짐) 같은 내용이 게임톡 글 하나로도 올라가며, 이때 위 게임톡 글 항목과 닉네임이 함께 저장됩니다. 끄면 게임톡에는 올라가지 않습니다.</li>
+    <li><b>1차 필터</b>: 욕설·비하 표현, 링크(URL), 도배는 앱에서 먼저 차단합니다. 서버에서도 본문·닉네임 길이, 글 종류, URL 금지, 쿠폰 코드 형식(영문·숫자와 -·_·!, 2~40자)을 다시 검사합니다.</li>
+    <li><b>신고·차단</b>: 앱 안의 ‘신고’ 버튼으로 사유를 골라 접수하고, ‘차단’을 누른 닉네임의 글은 이 기기에서 숨깁니다. 접수된 신고는 운영자가 24시간 안에 확인해 숨김·삭제 여부를 정합니다.</li>
+    <li><b>내 글 수정·삭제</b>: 공개 API에는 수정·삭제 권한이 없어 앱 안에서 글을 고치거나 지울 수 없습니다. <b>삭제·숨김을 원하면</b> 아래 문의 이메일로 게임 이름·닉네임·글 내용(또는 작성 시각)을 알려 주세요. 본인 확인이 가능한 범위에서 운영자가 지체 없이(영업일 기준 7일 이내) 숨김·삭제 처리합니다. 신고된 글은 운영자 판단으로 숨김·삭제될 수 있습니다.</li>
+    <li><b>보관</b>: 게임톡 글·쿠폰 제보·투표 기록은 운영자가 삭제하거나 서비스가 끝날 때까지 보관합니다. 신고 기록은 처리 완료 후 1년 동안 보관한 뒤 파기합니다.</li>
+    <li><b>연결이 끊겼을 때</b>: 게임톡 글·쿠폰 제보는 서버로 보내지 못하고 이 기기에만 저장됩니다(오프라인 캐시). 연결이 돌아와도 자동으로 서버에 올라가지는 않습니다.</li>
+  </ul>
+
+  <h2>5. 게임톡 답글</h2>
+  <p>게임톡 글에 남기는 짧은 답글은 <b>이 기기에만</b> 저장되며 다른 사용자에게 보이지 않습니다.</p>
+
+  <h2>6. 앱 권한</h2>
+  <p>앱은 아래 권한을 선언합니다. 모두 설치할 때 자동으로 허용되는 일반 권한이라 실행 중에 권한을 묻는 팝업은 없습니다. 광고 SDK(Google Mobile Ads)가 내부적으로 선언한 권한도 사실대로 함께 적었습니다.</p>
+  <table>
+    <tr><th>권한</th><th>선언 주체 · 쓰임</th></tr>
+    <tr><td>INTERNET</td><td>앱 · 공개 쿠폰 피드 내려받기, Supabase 실시간 게임톡·쿠폰 제보 연결, 광고(Google AdMob) 불러오기</td></tr>
+    <tr><td>com.google.android.gms.permission.AD_ID</td><td>광고 SDK · 광고 제공·빈도 제한 (Google Mobile Ads SDK)</td></tr>
+    <tr><td>ACCESS_NETWORK_STATE</td><td>광고 SDK · 네트워크 연결 상태 확인 (광고 요청·재시도)</td></tr>
+    <tr><td>READ_BASIC_PHONE_STATE</td><td>광고 SDK · 기기 기본 상태 확인 (런타임 권한 요청 아님, 전화번호·통화 기록 접근 없음)</td></tr>
+    <tr><td>WAKE_LOCK</td><td>광고 SDK · 광고를 불러오는 동안 화면이 꺼지지 않게 유지</td></tr>
+    <tr><td>FOREGROUND_SERVICE</td><td>광고 SDK가 의존하는 작업 라이브러리(androidx.work) 선언 · 앱이 직접 쓰는 기능 없음</td></tr>
+    <tr><td>kr.hjhapps.ddakcoupon.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</td><td>앱 내부 서명 권한 · 앱 안에서만 쓰는 방송 수신 보호용(다른 앱은 사용하지 못함)</td></tr>
+  </table>
+  <p>위 권한 외에 위치·연락처·카메라·사진·마이크·알림 권한은 선언하지 않습니다.</p>
+
+  <h2>7. 광고 (Google AdMob)</h2>
+  <ul>
+    <li>광고는 <b>홈 화면 하단의 배너 1개</b>만 표시됩니다. 코드를 복사하거나 교환 페이지를 열 때 막는 전면·보상형 광고는 없습니다.</li>
+    <li>Google 및 광고 파트너는 광고 제공을 위해 기기 정보·광고 ID(AAID) 등을 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/ads">Google 광고 기술</a>을 확인해 주세요.</li>
+    <li>EEA·영국·스위스 사용자에게는 Google UMP 동의 메시지가 게시된 경우 동의 절차가 표시됩니다.</li>
+    <li>광고 ID 재설정·삭제는 폰 설정 → Google → 광고에서 할 수 있습니다.</li>
+  </ul>
+
+  <h2>8. 외부 링크 · 게임사와의 관계</h2>
+  <ul>
+    <li>게임 카드의 ‘공식 교환 페이지 열기’는 각 게임사가 운영하는 <b>공식 교환 웹페이지</b>를 기본 브라우저로 엽니다. 그때부터는 해당 게임사·웹사이트의 개인정보처리방침이 적용됩니다.</li>
+    <li>쿠폰 코드는 사용자가 ‘복사’를 눌러 직접 게임사 페이지나 게임 안에 붙여넣습니다. 앱이 대신 입력하거나 전송하지 않습니다.</li>
+    <li>딱쿠폰은 어떤 게임 개발사·배급사와도 <b>제휴·후원·보증 관계가 없으며 공식 앱이 아닙니다.</b> 게임 이름·상표는 각 소유자의 것이고, 이를 알아보기 쉽게 표시하는 용도로만 씁니다. 게임 로고·캐릭터·스크린샷은 사용하지 않습니다.</li>
+  </ul>
+
+  <h2>9. 제3자 제공 · 처리 위탁 · 보관 · 파기</h2>
+  <ul>
+    <li><b>판매하지 않습니다</b>: 개발자는 사용자의 개인정보나 작성한 글을 팔거나 광고 목적으로 다른 곳에 넘기지 않습니다.</li>
+    <li><b>Supabase</b>: 게임톡 글·투표 기록·신고·쿠폰 제보의 저장과 실시간 전달을 맡습니다(클라우드 데이터베이스 호스팅).</li>
+    <li><b>Google AdMob</b>: 광고 표시와 광고 ID 처리(7번).</li>
+    <li><b>기기 데이터</b>: 앱 안의 삭제 기능(차단 해제 등), 폰 설정의 앱 데이터 삭제, 앱 삭제로 언제든 지울 수 있습니다.</li>
+    <li><b>서버 데이터</b>: 게임톡 글·쿠폰 제보의 삭제·숨김은 문의 이메일로 요청할 수 있습니다(4번).</li>
+  </ul>
+
+  <h2>10. 아동의 개인정보</h2>
+  <p>딱쿠폰은 13세 이상을 대상으로 하며, 어린이의 개인정보를 알면서 수집하지 않습니다.</p>
+
+  <h2>11. 쿠폰 정보의 한계</h2>
+  <div class="note">
+    <b>안내용 정보입니다.</b> 쿠폰 코드·보상·만료일은 각 게임사가 공개한 공지·공식 소셜 채널·공개 트래커 등 <b>공개 출처를 자동 수집</b>해 정리한 것입니다.
+    게임사 공식 API가 아니므로 내용이 실제와 다르거나 늦을 수 있고, 코드는 계정당 1회·선착순·지역 제한·예고 없는 종료 등 게임사 사정에 따라 바뀔 수 있습니다.
+    ‘됨 / 안됨’ 표시와 쿠폰 제보는 사용자 참여 정보이며 통계나 보증이 아닙니다. 최종 조건은 게임사의 공지와 게임 내 안내를 확인해 주세요.
+  </div>
+
+  <h2>12. 방침 변경 · 문의</h2>
+  <p>이 방침이 바뀌면 이 페이지에 시행일과 함께 공지합니다. 문의·삭제 요청: <a href="mailto:nambu3301@naver.com">nambu3301@naver.com</a></p>
+
+  <div class="en">
+    <h1 style="font-size:20px">TapCoupon Privacy Policy</h1>
+    <p class="sub">Effective: January 2, 2027 · App: TapCoupon (딱쿠폰) · Package: kr.hjhapps.ddakcoupon</p>
+
+    <div class="box">
+      <b>Short version</b>
+      <p style="margin:6px 0 0">TapCoupon has <b>no sign-up, no login and no real-name account.</b>
+      The coupon list comes from a public JSON feed (GitHub Pages).
+      Favourites, language settings, your block list, replies and the offline copy are stored <b>only on your device</b>.
+      <b>Game Talk posts, likes, reports and code reports</b> are shared in real time with other users, so they are
+      <b>stored in a Supabase database together with an anonymous nickname</b> (section 4).
+      The only third-party processing for advertising comes from the <b>single Google AdMob banner</b> at the bottom of the home screen.
+      The January 2027 release has no in-app purchases.</p>
+    </div>
+
+    <h2>1. What we do not collect</h2>
+    <ul>
+      <li><b>Account data</b>: no name, phone number, email or birthday is requested, and no account is created.</li>
+      <li><b>Device permissions</b>: no location, contacts, camera, photos, microphone or notification permission is requested. Only the permissions listed in section 6 are declared; all are normal install-time permissions, so no permission pop-up appears while using the app.</li>
+      <li><b>Usage history</b>: which codes you copied or which games you starred is never sent to the developer.</li>
+      <li><b>Real name or contact details</b>: Game Talk and code reports use an anonymous nickname generated by the app (e.g. Explorer#123) or a nickname you choose. Your real name is never required.</li>
+    </ul>
+
+    <h2>2. Stored only on your device</h2>
+    <ul>
+      <li><b>Settings</b>: language (Korean / English), sort and filter choices, recent games, recent nickname.</li>
+      <li><b>My Games</b>: the games you starred.</li>
+      <li><b>Game Talk replies &amp; blocks</b>: replies you wrote, nicknames you blocked, “Reported” marks on posts.</li>
+      <li><b>Your taps on this device</b>: a local record that you already liked / voted (to prevent duplicate votes), and local votes on static feed coupons.</li>
+      <li><b>Offline copy</b>: the last downloaded public coupon feed and a cache of Game Talk posts and code reports so they still show offline.</li>
+      <li>Game Talk posts or code reports you sent while offline (kept locally because they could not be sent to the server).</li>
+    </ul>
+    <p>All of the above lives <b>only in this app’s storage on this device</b>. You can remove it by clearing the app’s data in phone settings or by uninstalling the app.</p>
+
+    <h2>3. Downloading the public coupon feed</h2>
+    <ul>
+      <li>When the app opens it downloads a <b>read-only public file</b> (GitHub Pages, backup on GitHub raw) to keep the coupon list fresh:
+        <ul>
+          <li><code>https://power33014431-cmyk.github.io/tapcoupon/coupons.json</code></li>
+          <li><code>https://raw.githubusercontent.com/power33014431-cmyk/tapcoupon/main/public/coupons.json</code></li>
+        </ul>
+      </li>
+      <li>These requests carry no personal data or device identifiers. What comes back is public information: game names, codes, rewards and sources.</li>
+      <li>If the network is unavailable, the app shows the last saved copy or the copy bundled inside the app.</li>
+    </ul>
+
+    <h2>4. Game Talk &amp; code reports (shared live — Supabase)</h2>
+    <p>To share Game Talk and code reports in real time, they are stored in <b>Supabase</b> (a hosted cloud PostgreSQL database service, project <code>mimirxedvpupgmfsxvwi</code>) and the app connects with Supabase’s public (publishable) key. The app does not sign in to Supabase and there is no user account. What the app sends and receives:</p>
+    <table>
+      <tr><th>Item</th><th>What is stored</th><th>Who can see it</th></tr>
+      <tr>
+        <td><b>Game Talk posts</b><br><code>tc_messages</code></td>
+        <td>Game ID and game name (talk-only games), nickname (auto-generated anonymous or a nickname you typed, up to 12 characters), tag (Code Drop · Chat · Question), text (up to 140 characters), like count, time posted</td>
+        <td>Public to all users in real time</td>
+      </tr>
+      <tr>
+        <td><b>Likes and Worked / Didn’t work votes</b><br><code>tc_votes</code></td>
+        <td>The post or report ID, the kind of vote (like / worked / didn’t work) and the time. <b>Who voted is not stored.</b></td>
+        <td>Individual records cannot be read; only the totals are shown</td>
+      </tr>
+      <tr>
+        <td><b>Reports</b><br><code>tc_reports</code></td>
+        <td>Target type (post), target post ID, report reason (up to 300 characters), time</td>
+        <td>Operator only (not readable from the app or the public API)</td>
+      </tr>
+      <tr>
+        <td><b>Code reports</b><br><code>tc_submissions</code></td>
+        <td>Game ID, coupon code (letters, digits and - _ !, case kept as typed), reward description (optional), expiry date (optional), review status (pending / verified / rejected), worked and didn’t-work counts, time posted</td>
+        <td>Public to all users immediately (“Reported · Pending review”; shown as “User-verified” with 3+ Worked votes) · the reporter’s nickname is not stored in this item</td>
+      </tr>
+    </table>
+    <ul>
+      <li><b>Report notice</b>: when you report a code with “Also post a report notice in Game Talk” on (default), the same text is also posted as one Game Talk message, which stores the Game Talk fields and nickname above. Turn it off and nothing is posted to Game Talk.</li>
+      <li><b>First-pass filter</b>: slurs, links (URLs) and spam are blocked in the app first. The server checks again: text and nickname length, tag values, a ban on URLs, and the coupon code format (letters, digits and - _ !, 2–40 characters).</li>
+      <li><b>Report &amp; block</b>: the in-app Report button sends a chosen reason, and posts from a nickname you block are hidden on this device. An operator reviews each report within 24 hours and decides whether to hide or remove the post.</li>
+      <li><b>Editing or deleting your post</b>: the public API has no update or delete permission, so posts cannot be edited or removed inside the app. <b>To request removal or hiding</b>, email the address below with the game name, nickname and the text (or time) of the post. After confirming ownership as far as possible, the operator will hide or delete it without delay (within 7 business days). Reported posts may be hidden or removed at the operator’s discretion.</li>
+      <li><b>Retention</b>: Game Talk posts, code reports and vote records are kept until the operator deletes them or the service ends. Report records are kept for one year after the report is handled, then deleted.</li>
+      <li><b>When offline</b>: Game Talk posts and code reports that cannot reach the server are kept only on this device (offline cache). They are not uploaded automatically when the connection returns.</li>
+    </ul>
+
+    <h2>5. Game Talk replies</h2>
+    <p>Short replies to Game Talk posts are stored <b>only on this device</b> and are not shown to other users.</p>
+
+    <h2>6. Permissions</h2>
+    <p>The app declares the permissions below. All are normal install-time permissions, so no permission pop-up appears while using the app. Permissions declared internally by the ad SDK (Google Mobile Ads) are listed as well.</p>
+    <ul>
+      <li><b>INTERNET</b> — app: downloading the public coupon feed, connecting to Supabase for live Game Talk and code reports, and loading ads (Google AdMob).</li>
+      <li><b>AD_ID</b> (com.google.android.gms.permission.AD_ID) — ad SDK: ad delivery and frequency capping (Google Mobile Ads SDK).</li>
+      <li><b>ACCESS_NETWORK_STATE</b> — ad SDK: checking network connectivity for ad requests and retries.</li>
+      <li><b>READ_BASIC_PHONE_STATE</b> — ad SDK: checking basic device state (not a runtime permission request; no access to phone number or call log).</li>
+      <li><b>WAKE_LOCK</b> — ad SDK: keeping the screen awake while an ad is loading.</li>
+      <li><b>FOREGROUND_SERVICE</b> — declared by the work library the ad SDK depends on (androidx.work); the app itself uses no foreground service.</li>
+      <li><b>kr.hjhapps.ddakcoupon.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</b> — app-internal signature permission protecting internal broadcasts (other apps cannot use it).</li>
+      <li>No location, contacts, camera, photos, microphone or notification permissions are declared.</li>
+    </ul>
+
+    <h2>7. Ads (Google AdMob)</h2>
+    <ul>
+      <li>One banner, at the bottom of the home screen only. No interstitial or rewarded ad blocks copying a code or opening a redeem page.</li>
+      <li>Google and its partners may process device information and the advertising ID to serve ads. See <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">How Google uses ads</a>.</li>
+      <li>Users in the EEA, UK and Switzerland see a consent flow when a Google UMP message is published.</li>
+      <li>You can reset or delete your advertising ID in Settings → Google → Ads.</li>
+    </ul>
+
+    <h2>8. External links &amp; relationship with game publishers</h2>
+    <ul>
+      <li>“Open official redeem page” opens the <b>official redeem website</b> run by each game publisher in your browser. From that point the publisher’s own privacy policy applies.</li>
+      <li>You copy a code and paste it into the publisher’s page or game yourself. The app never enters or submits it for you.</li>
+      <li>TapCoupon is <b>not affiliated with, sponsored by or endorsed by any game developer or publisher, and is not an official game app.</b> Game names and trademarks belong to their owners and are shown for identification only. No game logos, characters or screenshots are used.</li>
+    </ul>
+
+    <h2>9. Sharing, processors, retention, deletion</h2>
+    <ul>
+      <li><b>Never sold</b>: the developer does not sell your personal data or posts, and does not pass them to anyone for advertising.</li>
+      <li><b>Supabase</b>: stores Game Talk posts, vote records, reports and code reports and delivers them in real time (cloud database hosting).</li>
+      <li><b>Google AdMob</b>: shows ads and processes the advertising ID (section 7).</li>
+      <li><b>Device data</b>: can be removed any time from the app (for example unblocking), by clearing the app’s data in phone settings, or by uninstalling the app.</li>
+      <li><b>Server data</b>: removal or hiding of Game Talk posts and code reports can be requested by email (section 4).</li>
+    </ul>
+
+    <h2>10. Children</h2>
+    <p>TapCoupon is intended for users aged 13 and over and does not knowingly collect personal information from children.</p>
+
+    <h2>11. Limits of coupon information</h2>
+    <div class="note">
+      <b>Information only.</b> Codes, rewards and end dates are compiled by automatically reading <b>public sources</b> such as game notices, official social channels and public trackers.
+      There is no official publisher API, so details may differ from or lag behind the game, and codes can change or end without notice (one per account, limited stock, region locks, early closure).
+      Worked / Didn’t work marks and code reports come from users and are not statistics or a guarantee. Always check the publisher’s notice and the in-game notice for the final terms.
+    </div>
+
+    <h2>12. Changes &amp; contact</h2>
+    <p>Changes to this policy will be posted on this page with a new effective date. Contact and removal requests: <a href="mailto:nambu3301@naver.com">nambu3301@naver.com</a></p>
+  </div>
+
+  <p class="foot">딱쿠폰 (TapCoupon) · kr.hjhapps.ddakcoupon · 개인정보처리방침 v1.1 (2027-01-02 · 광고 SDK 내부 선언 권한 7개 · 닉네임 12자 · 쿠폰 코드 형식(영문·숫자·-·_·!) 반영)</p>
+</div>
+</body>
+</html>
